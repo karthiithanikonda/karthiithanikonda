@@ -7,6 +7,8 @@
 
 I turn machine learning models into complete applications: model, back end, database and web page.
 
+🎓 RVR & JC College of Engineering  ·  💼 [Connect with me on LinkedIn](https://www.linkedin.com/in/karthik-thanikonda-b8b566412)
+
 <picture>
   <source media="(max-width: 600px)" srcset="highlights-mobile.svg">
   <img src="highlights.svg" alt="6 applications with code and setup. 5 tested on GitHub at every code update. 94% of fakes caught in 3,216 test clips. 113 conditions in the symptom checker." width="100%">
