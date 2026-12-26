@@ -1,7 +1,9 @@
 <picture>
   <source media="(max-width: 600px)" srcset="banner-mobile.svg">
-  <img src="banner.svg" alt="I build machine learning apps, from the trained model to the web page" width="100%">
+  <img src="banner.svg" alt="Thanikonda Karthik. I build machine learning apps, from the trained model to the web page" width="100%">
 </picture>
+
+# Hi, I'm Thanikonda Karthik 👋
 
 I turn machine learning models into complete applications: model, back end, database and web page.
 
