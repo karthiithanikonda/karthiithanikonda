@@ -1,6 +1,6 @@
 <picture><source media="(max-width: 600px)" srcset="hero-phone.svg"><img src="hero.svg" alt="Thanikonda Karthik. Real or fake? I build software that can tell. Machine learning and full-stack web apps." width="100%"></picture>
 
-**RVR & JC College of Engineering** · [LinkedIn](https://www.linkedin.com/in/karthik-thanikonda-b8b566412) · [Try OpportUnity, live](https://karthiithanikonda.github.io/opportunity/)
+**B.Tech in AI & ML, 3rd year**, RVR & JC College of Engineering · [LinkedIn](https://www.linkedin.com/in/karthik-thanikonda-b8b566412) · [Try OpportUnity, live](https://karthiithanikonda.github.io/opportunity/)
 
 <a href="https://github.com/karthiithanikonda/Deepfake_Detection"><picture><source media="(max-width: 600px)" srcset="project-deepfake-phone.svg"><img src="project-deepfake.svg" alt="Deepfake Detection: 94% of fakes caught, in 3,216 test clips the model had never seen. See the code." width="100%"></picture></a>
 
