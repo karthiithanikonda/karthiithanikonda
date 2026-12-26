@@ -7,12 +7,33 @@
 
 I turn machine learning models into complete applications: model, back end, database and web page.
 
-🎓 RVR & JC College of Engineering  ·  💼 [Connect with me on LinkedIn](https://www.linkedin.com/in/karthik-thanikonda-b8b566412)
+- 🎓 **College:** RVR & JC College of Engineering
+- 💼 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/karthik-thanikonda-b8b566412)
+- 🚀 **Try my work:** [OpportUnity](https://karthiithanikonda.github.io/opportunity/), a live website that matches students with internships and hackathons
 
 <picture>
-  <source media="(max-width: 600px)" srcset="highlights-mobile.svg">
-  <img src="highlights.svg" alt="5 applications with code and setup. 4 tested on GitHub at every code update. 94% of fakes caught in 3,216 test clips. 113 conditions in the symptom checker." width="100%">
+  <source media="(max-width: 600px)" srcset="stats-mobile.svg">
+  <img src="stats.svg" alt="GitHub stats: 8 public projects, 106 contributions in the last year, 6 projects tested at every update, 1 live website, 94% of fakes caught by the deepfake detector. Languages: Python 48.4%, TypeScript 34.7%, JavaScript 12.1%, CSS 4.2%, HTML 0.6%." width="100%">
 </picture>
+
+## Skills
+
+<table>
+<tr>
+<th align="left">Languages</th>
+<th align="left">Machine learning</th>
+<th align="left">Web and databases</th>
+</tr>
+<tr>
+<td valign="top"><img src="skills-languages.svg" alt="Python, TypeScript, JavaScript, HTML, CSS" width="252"></td>
+<td valign="top"><img src="skills-ml.svg" alt="PyTorch, scikit-learn, pandas, NumPy, OpenCV, Jupyter" width="252"></td>
+<td valign="top"><img src="skills-web.svg" alt="React, FastAPI, Flask, Node.js, Express, Tailwind CSS, PostgreSQL, SQLite, Prisma" width="252"></td>
+</tr>
+</table>
+
+## Tools I build and test with
+
+<p align="center"><img src="tools.svg" alt="Docker, GitHub Actions, pytest, Vite, Vitest, ESLint" width="360"></p>
 
 ## Short on time? Look here first
 
@@ -24,11 +45,18 @@ I turn machine learning models into complete applications: model, back end, data
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/karthiithanikonda/Deepfake_Detection"><img src="https://raw.githubusercontent.com/karthiithanikonda/Deepfake_Detection/HEAD/docs/images/dashboard.png" alt="Deepfake Detection"></a>
 <h3><a href="https://github.com/karthiithanikonda/Deepfake_Detection">Deepfake Detection</a></h3>
 <p>Finds manipulated faces and voices and explains the result in a PDF report. Caught <b>94% of fakes</b> in the test and wrongly flagged 3 of 75 fully real clips.</p>
 <p><sub>PyTorch · FastAPI · React</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/karthiithanikonda/opportunity"><img src="https://raw.githubusercontent.com/karthiithanikonda/opportunity/HEAD/docs/dashboard.png" alt="OpportUnity"></a>
+<h3><a href="https://github.com/karthiithanikonda/opportunity">OpportUnity</a></h3>
+<p><a href="https://github.com/karthiithanikonda/opportunity/actions"><img src="https://github.com/karthiithanikonda/opportunity/actions/workflows/site.yml/badge.svg" alt="Automated tests"></a></p>
+<p>Finds internships, hackathons and scholarships that fit a student's skills and tracks each application. <a href="https://karthiithanikonda.github.io/opportunity/"><b>Open the website</b></a></p>
+<p><sub>React · TypeScript · Vite</sub></p>
 </td>
 </tr>
 <tr>
@@ -40,11 +68,11 @@ I turn machine learning models into complete applications: model, back end, data
 <p><sub>TypeScript · Node.js · PostgreSQL</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/karthiithanikonda/AI-Based-Disease-Prediction-System"><img src="https://raw.githubusercontent.com/karthiithanikonda/AI-Based-Disease-Prediction-System/HEAD/docs/result.png" alt="Disease Prediction"></a>
-<h3><a href="https://github.com/karthiithanikonda/AI-Based-Disease-Prediction-System">Disease Prediction</a></h3>
-<p><a href="https://github.com/karthiithanikonda/AI-Based-Disease-Prediction-System/actions"><img src="https://github.com/karthiithanikonda/AI-Based-Disease-Prediction-System/actions/workflows/tests.yml/badge.svg" alt="Automated tests"></a></p>
-<p>Symptom checker in English, Telugu and Hindi, by text or voice. A student project, not a diagnosis.</p>
-<p><sub>FastAPI · scikit-learn</sub></p>
+<a href="https://github.com/karthiithanikonda/Movie-Recommendation-System"><img src="https://raw.githubusercontent.com/karthiithanikonda/Movie-Recommendation-System/HEAD/docs/suggestions.png" alt="Movie Recommendation"></a>
+<h3><a href="https://github.com/karthiithanikonda/Movie-Recommendation-System">Movie Recommendation</a></h3>
+<p><a href="https://github.com/karthiithanikonda/Movie-Recommendation-System/actions"><img src="https://github.com/karthiithanikonda/Movie-Recommendation-System/actions/workflows/tests.yml/badge.svg" alt="Automated tests"></a></p>
+<p>Pick up to five movies and get similar ones, with the reason for each. <b>57.5%</b> of test lists of ten had a movie the person liked, up from 32.1% in my first version.</p>
+<p><sub>FastAPI · scikit-learn · SQLite</sub></p>
 </td>
 </tr>
 <tr>
@@ -63,15 +91,19 @@ I turn machine learning models into complete applications: model, back end, data
 <p><sub>Python · Windows</sub></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/karthiithanikonda/AI-Based-Disease-Prediction-System"><img src="https://raw.githubusercontent.com/karthiithanikonda/AI-Based-Disease-Prediction-System/HEAD/docs/result.png" alt="Disease Prediction"></a>
+<h3><a href="https://github.com/karthiithanikonda/AI-Based-Disease-Prediction-System">Disease Prediction</a></h3>
+<p><a href="https://github.com/karthiithanikonda/AI-Based-Disease-Prediction-System/actions"><img src="https://github.com/karthiithanikonda/AI-Based-Disease-Prediction-System/actions/workflows/tests.yml/badge.svg" alt="Automated tests"></a></p>
+<p>Symptom checker in English, Telugu and Hindi, by text or voice. A student project, not a diagnosis.</p>
+<p><sub>FastAPI · scikit-learn</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/karthiithanikonda/Diabetes-Prediction-Using-Machine-Learning"><img src="https://raw.githubusercontent.com/karthiithanikonda/Diabetes-Prediction-Using-Machine-Learning/HEAD/screenshots/result.png" alt="Diabetes Prediction"></a>
+<h3><a href="https://github.com/karthiithanikonda/Diabetes-Prediction-Using-Machine-Learning">Diabetes Prediction</a></h3>
+<p>Predicts diabetes from eight medical values. 77.3% accurate on test data, but it misses about half of the people with diabetes. A learning project, not a diagnosis.</p>
+<p><sub>Flask · scikit-learn · SQLite</sub></p>
+</td>
+</tr>
 </table>
-
-## Tools, and where I used them
-
-| Area | Tools | Used in |
-| --- | --- | --- |
-| Machine learning | PyTorch, scikit-learn, pandas | Deepfake Detection, Disease Prediction |
-| Back end | FastAPI, Node.js, Express, SQLAlchemy, Prisma | All five applications |
-| Front end | React, TypeScript, Vite, Tailwind CSS | TeamFlow, Deepfake Detection |
-| Data and operations | PostgreSQL, SQLite, Docker, GitHub Actions | TeamFlow, StudBot |
-
-**Earlier work:** [Movie Recommendation](https://github.com/karthiithanikonda/Movie-Recommendation-System) · [Diabetes Prediction](https://github.com/karthiithanikonda/Diabetes-Prediction-Using-Machine-Learning) · [OpportUnity](https://github.com/karthiithanikonda/opportunity)
