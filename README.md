@@ -10,7 +10,7 @@ It also wrongly flagged 4% of fully real clips. [Read how I tested it](https://g
 
 No account needed, and a student's details stay in their own browser. [See the code](https://github.com/karthiithanikonda/opportunity).
 
-<a href="https://github.com/karthiithanikonda/Movie-Recommendation-System"><picture><source media="(max-width: 600px)" srcset="project-movies-phone.svg"><img src="project-movies.svg" alt="Movie Recommendation: 57.5% of suggestion lists had a movie the person liked, up from 32.1% in my first version. See the code." width="100%"></picture></a>
+<a href="https://github.com/karthiithanikonda/Movie-Recommendation-System"><picture><source media="(max-width: 600px)" srcset="project-movies-phone.svg"><img src="project-movies.svg" alt="Movie Recommendation: 59.5% of suggestion lists had a movie the person liked, up from 32.1% in my first version. See the code." width="100%"></picture></a>
 
 Measured with real ratings from 299 people. [Read how I compared them](https://github.com/karthiithanikonda/Movie-Recommendation-System#does-it-work-better-than-the-first-version).
 
