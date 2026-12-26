@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="6 applications with code and setup; 5 tested on GitHub at every code update; 94% of fakes caught in 3,216 test clips; 113 conditions in the symptom checker">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset=".6" stop-color="#10273d"/><stop offset="1" stop-color="#14506a"/></linearGradient><pattern id="p" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#9fd3de" fill-opacity=".16"/></pattern></defs>
+<rect width="600" height="400" rx="18" fill="url(#b)"/><rect width="600" height="400" rx="18" fill="url(#p)"/>
+<g font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="40" y="90" font-size="60" fill="#7fd6df" font-weight="700">6</text>
+<text x="40" y="132" font-size="28" fill="#fff" font-weight="600">applications</text>
+<text x="40" y="166" font-size="23" fill="#c5dbe6" >with code and setup</text>
+<text x="325" y="90" font-size="60" fill="#7fd6df" font-weight="700">5</text>
+<text x="325" y="132" font-size="28" fill="#fff" font-weight="600">tested on GitHub</text>
+<text x="325" y="166" font-size="23" fill="#c5dbe6" >at every code update</text>
+<text x="40" y="270" font-size="60" fill="#ffb454" font-weight="700">94%</text>
+<text x="40" y="312" font-size="28" fill="#fff" font-weight="600">of fakes caught</text>
+<text x="40" y="346" font-size="23" fill="#c5dbe6" >in 3,216 test clips</text>
+<text x="325" y="270" font-size="60" fill="#7fd6df" font-weight="700">113</text>
+<text x="325" y="312" font-size="28" fill="#fff" font-weight="600">conditions</text>
+<text x="325" y="346" font-size="23" fill="#c5dbe6" >in the symptom checker</text>
+</g>
+</svg>
