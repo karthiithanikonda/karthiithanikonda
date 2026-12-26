@@ -1,10 +1,12 @@
-![Machine learning and web apps, from the model to the screen](banner.svg)
+![I build machine learning apps, from the trained model to the web page](banner.svg)
 
 # Hi, welcome to my GitHub 👋
 
 I build complete applications around machine learning and AI: the model, the back end, the database and the web page. Every project here comes with its code and setup steps.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-D97706?style=flat-square&logo=scikitlearn&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-417E38?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white)
+
+![6 complete applications, 94% of fakes caught in 3,216 deepfake test clips, 113 conditions covered by the symptom checker, 3 languages by voice](highlights.svg)
 
 ## Featured projects
 
