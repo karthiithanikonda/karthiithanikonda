@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="I build machine learning apps, from the trained model to the web page">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Thanikonda Karthik. I build machine learning apps, from the trained model to the web page">
 <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset=".6" stop-color="#10273d"/><stop offset="1" stop-color="#14506a"/></linearGradient><pattern id="p" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#9fd3de" fill-opacity=".16"/></pattern></defs>
 <rect width="600" height="400" rx="18" fill="url(#b)"/><rect width="600" height="400" rx="18" fill="url(#p)"/>
 <g font-family="'Segoe UI',Helvetica,Arial,sans-serif">
-<text x="40" y="110" font-size="58" fill="#fff" font-weight="700">I build machine</text>
-<text x="40" y="176" font-size="58" fill="#fff" font-weight="700">learning apps</text>
-<text x="40" y="232" font-size="27" fill="#c5dbe6" >From the trained model</text>
-<text x="40" y="268" font-size="27" fill="#c5dbe6" >to a web page people can use</text>
+<text x="40" y="110" font-size="58" fill="#fff" font-weight="700">Thanikonda</text>
+<text x="40" y="176" font-size="58" fill="#fff" font-weight="700">Karthik</text>
+<text x="40" y="232" font-size="27" fill="#c5dbe6" >I build machine learning apps,</text>
+<text x="40" y="268" font-size="27" fill="#c5dbe6" >from the model to the web page</text>
 <rect x="40" y="306" width="130" height="52" rx="26" fill="#fff" fill-opacity=".08" stroke="#7fd6df"/>
 <text x="105" y="341" font-size="26" fill="#fff" text-anchor="middle">Python</text>
 <rect x="182" y="306" width="140" height="52" rx="26" fill="#fff" fill-opacity=".08" stroke="#7fd6df"/>
